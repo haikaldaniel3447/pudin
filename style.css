@@ -1,0 +1,80 @@
+   .body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 20px;
+        background: #f5f5f5;
+    }
+
+    .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+        border : 2px solid #000;
+    }
+
+    .logo {
+        font-weight: bold;
+        font-size: 20px;
+        border: 2px solid #000;
+        padding: 5px 10px;
+    }
+
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .card {
+        background: #fff;
+        padding: 20px;
+        border-radius: 8px;
+        flex: 1 1 300px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    
+    .images {
+        position: relative;
+        height: 200px;
+    }
+
+    .images img {
+        width: 120px;
+        height: 120px;
+        object-fit: cover;
+        border-radius: 10px;
+        position: absolute;
+    }
+
+    .img1 { 
+        top: 20px; left: 20px; z-index: 2; 
+    }
+    .img2 {
+        top: 50px; left: 60px; z-index: 1;
+    }
+    .img3 {
+        top: 20px; left: 20px; z-index: 2; width: 90px;
+    }
+
+
+    .biodata ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    .biodata li {
+        margin: 10px 0;
+    }
+
+    .nota a {
+        display: block;
+        margin: 8px 0;
+        text-decoration: underline;
+        color: blue;
+    }
+
+    .nota a:hover {
+        text-decoration: overline;
+    }
